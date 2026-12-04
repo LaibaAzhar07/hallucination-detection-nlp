@@ -187,7 +187,7 @@ def plot_training_curves():
     else:
         with open(log_path) as f:
             data = json.load(f)
-        log = data["log"]
+        log = data["log"] if isinstance(data, dict) else data
 
     epochs    = [e["epoch"]     for e in log]
     tl        = [e["train_loss"] for e in log]

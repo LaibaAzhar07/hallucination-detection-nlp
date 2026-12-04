@@ -1,0 +1,15 @@
+{
+  "total": 94,
+  "train": 65,
+  "val": 14,
+  "test": 15,
+  "label_dist": {
+    "0": 47,
+    "1": 47
+  },
+  "task_dist": {
+    "qa": 40,
+    "dialogue": 30,
+    "summarization": 24
+  }
+}
